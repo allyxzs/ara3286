@@ -1,0 +1,10 @@
+name: ara3286
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tool Sharpening Batch Estimator — estimates yield, losses and material per finished piece in a tool sharpening batch (ARA 3286, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3286:
+    main: src/main.cr
